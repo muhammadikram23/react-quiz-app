@@ -222,4 +222,4 @@ Frontend Developer focused on building modern, responsive, and interactive web a
 
 ## 📄 License
 
-This project is open-source and available under the MIT License.
+This project is open-source and for educational purpose.
